@@ -19,3 +19,9 @@ Welcome to the Maryland-Hydrology wiki!
 * Line file that is more detailed than the Rivers and Streams data
 * Has topology
 * Also somewhat generalized
+
+## [Maryland DNR Wetlands - MD iMAP](http://data.imap.maryland.gov/datasets/7694c2a89467420b9d0ba35dda0a4ff0_1)
+
+* Polygon with classifications
+* **Much more detailed**
+* Best option
