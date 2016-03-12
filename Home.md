@@ -12,8 +12,10 @@ Welcome to the Maryland-Hydrology wiki!
 
 * Fairly comprehensive polygon layer.
 * Looks useful
+* Somewhat generalized, though probably good enough for OSM
 
 ## [Maryland Rivers - MD iMAP](http://data.imap.maryland.gov/datasets/fe7773f272644527b0b47116445d6efb_6)
 
 * Line file that is more detailed than the Rivers and Streams data
 * Has topology
+* Also somewhat generalized
